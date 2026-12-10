@@ -1,8 +1,5 @@
 # Changelog - Version 7.0
 
-> **Status: in development.** This document tracks changes landing on the `7.0` branch.
-> Nothing here is released yet, and the contents may still change.
-
 ## Bug Fixes
 
 - **`fromHex()` now throws a clear `InvalidArgumentException` for a value that does not fit
